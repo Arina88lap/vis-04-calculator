@@ -1,0 +1,10 @@
+services:
+  calculator:
+    build: .
+    image: arina-calculator:lab4
+    volumes:
+      - history:/data
+
+volumes:
+  history:
+    name: arina-calculator-history
